@@ -1,5 +1,21 @@
 # Changelog
 
+## [2.0.0](https://github.com/diplodoc-platform/translation/compare/v1.10.5...v2.0.0) (2026-12-01)
+
+
+### ⚠ BREAKING CHANGES
+
+* **translation:** Translation requires Markdown-it 15 and uses Transform 5. Existing supported Markdown syntax continues to round-trip through XLIFF.
+
+### Features
+
+* **translation:** adopt Transform 5 and Markdown-it 15 ([d31320f](https://github.com/diplodoc-platform/translation/commit/d31320f0fc222331fadbf6a9063be48d127a74f6))
+
+
+### Bug Fixes
+
+* **deps:** keep the Markdown-it development range aligned with its peer ([404f293](https://github.com/diplodoc-platform/translation/commit/404f2933626c1574d532d34150aa7acf90903bb4))
+
 ## [1.10.5](https://github.com/diplodoc-platform/translation/compare/v1.10.4...v1.10.5) (2026-11-24)
 
 
