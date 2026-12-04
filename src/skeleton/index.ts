@@ -29,6 +29,9 @@ import {rules} from './rules';
 
 export type SkeletonOptions = ConsumerOptions & ExtractionDiagnostics;
 
+// Enabling reference in the zero preset places it before paragraph, the only active block rule.
+const [reference] = new MarkdownIt('zero').enable('reference').block.ruler.getRules('');
+
 /**
  * `warnings` receives problems that left a part of the content untranslated
  * without failing the extraction.
@@ -58,6 +61,22 @@ export function skeleton(
     md.disable('text_join');
     md.disable('entity');
     md.disable('code');
+
+    md.block.ruler.before('reference', 'markdown_comments', (state, line, endLine, silent) => {
+        const start = state.bMarks[line] + state.tShift[line];
+        const source = state.src.slice(start, state.eMarks[line]);
+
+        if (!/^\[\/\/\]:[ \t]*#(?=[ \t]|$)/.test(source)) {
+            return false;
+        }
+
+        const consumed = reference(state, line, endLine, silent);
+        if (consumed && state.env.references) {
+            delete state.env.references['//'];
+        }
+
+        return consumed;
+    });
 
     md.normalizeLink = (a: string) => a;
     md.normalizeLinkText = (a: string) => a;
