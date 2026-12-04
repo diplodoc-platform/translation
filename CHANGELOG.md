@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/diplodoc-platform/translation/compare/v2.0.0...v2.0.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* markdown comments ([#316](https://github.com/diplodoc-platform/translation/issues/316)) ([1d2f09c](https://github.com/diplodoc-platform/translation/commit/1d2f09c3de35ad4ac295271031848728016c0107))
+
 ## [2.0.0](https://github.com/diplodoc-platform/translation/compare/v1.10.5...v2.0.0) (2026-12-01)
 
 
