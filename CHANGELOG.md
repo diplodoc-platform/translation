@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.2](https://github.com/diplodoc-platform/translation/compare/v2.0.1...v2.0.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update fast-uri to 3.1.9 ([5376be5](https://github.com/diplodoc-platform/translation/commit/5376be5e6ca01dd7f06ef3b80f5e7a4eb6d3ceb7))
+
 ## [2.0.1](https://github.com/diplodoc-platform/translation/compare/v2.0.0...v2.0.1) (2026-12-04)
 
 
